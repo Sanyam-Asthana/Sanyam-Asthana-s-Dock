@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <title>An Introduction to Neural Networks and PyTorch</title>
+
+        <meta charset="UTF-8">
+        <meta name="description" content="A ground-up introduction to neural networks and PyTorch">
+
+        <meta name="keywords" content="neural, networks, PyTorch">
+        <meta name="author" content="Sanyam Asthana, Rahil Prakash">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta property="og:title" content="IAn Introduction to Neural Networks and PyTorch">
+        <meta property="og:description" content="A ground-up guide to neural networks and PyTorch">
+        <meta property="og:url" content="https://sanyam-asthana.vercel.app/articles/pytorch-intro/index.html">
+
+        <style>
+            body {
+                margin-inline: auto;
+                max-width: 75ch;
+                padding-inline: 1.25rem;
+                line-height: 1.45;
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            }
+        </style>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/default.min.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/languages/python.min.js"></script>
+
+        <script>hljs.highlightAll();</script>
+    </head>
+
+    <body>
+        <h1>An Introduction to Neural Networks and PyTorch</h1>
+        <h2><a href="../../index.html">Sanyam Asthana</a>, Rahil Prakash, 16th December 2026</h2>
+
+        <hr>
+
+        <main>
+            <section>
+                <h3>Introduction</h3>
+                
+                <p><b>Neural networks</b> (neural nets for short) are the backbone of modern deep learning. Neural nets have actually been around for as early as 1873, when they were first proposed (crazy, right?).</p>
+                
+                <p><b>PyTorch</b> is a deep-learning framework for Python by Meta. It gives you fine-grained control over your models and their training procedures.</p>
+
+                <p>Here, we'll discuss about the basics of neural networks and consequently train two nets to predict the outputs of the <b>OR</b> and <b>XOR</b> boolean functions, respectively.</p>
+            </section>
+
+            <section>
+                <h3>Prerequisites</h3>
+
+                <p>A basic understanding of matrix multiplication is all what's needed :)</p>
+
+                <pre><code class="language-python">
+import numpy as np
+import matplotlib.pyplot as plt
+                </pre></code>
+            </section>
+            
+            <section>
+                <h3>The Perceptron</h3>
+
+                <p>A perceptron is an attempt to model a biological neuron. A biological neuron accumulates information, and fires i.e. propagates a message to the next neuron (or doesn't) based on the information it has received.</p>
+
+                <p>A perceptron works in a similar way. It collects inputs from the previous perceptrons (or the source data), does some magic, and propagates information to the next perceptron.
+
+                <h3>What does a Perceptron do?</h3>
+                
+                A perceptron simply takes every input, multiplies them by a weight, adds a bias to it, and (possibly combines and) gives an output.
+                This is not unlike matrix multiplication. For example for a 2-bit input to a 1-bit output, our effective parameters are w1, w2 and b
+                [i1, i2] -> [w1*i1 + w2*i2 + b]
+                For multiple outputs, it can be written as 
+                [i1, i2] -> [w11*i1 + w12*i2 + b1, w21*i1 + w22*i2 + b2]
+                where each output is a separate neuron
+            </section>
+        </main>
+    </body>
+</html>
